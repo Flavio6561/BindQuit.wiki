@@ -4,5 +4,5 @@
 > Initial version  
 
 - Version 1.1.0:
-> Added singleplayer support  
-> Added images in README and modrinth page
+> - Added singleplayer support  
+> - Added images in README and modrinth page
