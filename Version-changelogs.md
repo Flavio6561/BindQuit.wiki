@@ -11,3 +11,6 @@
 > - Added ufficial 1.21.3 & 1.21.4 support
 > - Minor changes to README
 > - Changed message when disconnected from a singleplayer world
+
+- Version 1.1.2:
+> - Fixed disconnect bug: now the multiplayer bind disconnects you instantly
