@@ -16,6 +16,6 @@
 > - Fixed disconnect bug: now the multiplayer bind disconnects you instantly
 
 - Version 1.1.3:
-> - Modifies README
+> - Modified README
 > - Added latest build versions
 > - Fixed / added links in ModMenu page
