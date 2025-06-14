@@ -1,14 +1,14 @@
 ### BindQuit versions changelogs
 
 - Version 1.0.0:  
-> Initial version  
+> Initial version
 
 - Version 1.1.0:
-> - Added singleplayer support  
+> - Added singleplayer support
 > - Added images in README and modrinth page
 
 - Version 1.1.1:
-> - Added ufficial 1.21.3 & 1.21.4 support
+> - Added 1.21.3 & 1.21.4 support
 > - Minor changes to README
 > - Changed message when disconnected from a singleplayer world
 
@@ -19,3 +19,8 @@
 > - Modified README
 > - Added latest build versions
 > - Fixed / added links in ModMenu page
+
+- Version 1.1.4:
+> - Added GNU General Public License v3.0 License
+> - Added latest build versions
+> - Added 1.21.5 support
