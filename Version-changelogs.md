@@ -24,3 +24,7 @@
 > - Added GNU General Public License v3.0 License
 > - Added latest build versions
 > - Added 1.21.5 support
+
+- Version 1.1.5:
+> - Added latest build versions
+> - Added 1.21.6 and 1.21.7 support
