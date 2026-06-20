@@ -28,3 +28,7 @@
 - Version 1.1.5:
 > - Added latest build versions
 > - Added 1.21.6-1.21.11 support
+
+- Version 1.1.6:
+> - Added latest build versions
+> - Added 26.1.x and 26.2 support
